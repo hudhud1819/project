@@ -1,0 +1,176 @@
+.f23-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+/* --- HEADER BOX --- */
+.f23-header-box {
+    width: 1200px;
+    border: 4px solid black;
+    box-sizing: border-box;
+    margin-bottom: 25px; /* Gap between header and body */
+}
+
+.f23-header-box .document-header {
+    border: none !important;
+    width: 100% !important;
+}
+
+/* --- BODY BOX --- */
+.f23-body-box {
+    width: 1200px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    position: relative;
+    background: white;
+}
+
+.f23-top-info {
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.f23-border-input {
+    border: none;
+    border-bottom: 1px solid black;
+    margin-left: 10px;
+    width: 400px;
+    outline: none;
+}
+
+/* --- TABLE STYLING --- */
+.f23-main-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.f23-main-table th, 
+.f23-main-table td {
+    border: 1px solid black;
+    padding: 5px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.f23-main-table thead th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+}
+
+.f23-main-table input, 
+.f23-main-table textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 11px;
+    text-align: center;
+    font-family: inherit;
+}
+
+.f23-main-table textarea {
+    resize: none;
+    height: 40px;
+}
+
+/* Column Widths */
+.f23-col-sn { width: 40px; }
+.f23-col-inst { width: 120px; }
+.f23-col-name { width: 150px; }
+.f23-col-addr { width: 80px; }
+.f23-col-service { width: 150px; }
+.f23-col-nature { width: 150px; }
+.f23-col-date { width: 100px; }
+.f23-col-remark { width: 150px; }
+
+.f23-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 120px;
+    color: rgba(0,0,0,0.03);
+    font-weight: bold;
+    pointer-events: none;
+}
+
+/* --- FOOTER INSTRUCTIONS --- */
+.f23-bottom-instruction {
+    border-top: 2px solid black;
+    padding: 15px;
+    text-align: center;
+}
+
+.f23-am { font-size: 16px; font-weight: bold; }
+.f23-en { font-size: 11px; margin-top: 4px; text-transform: uppercase; }
+
+.f23-actions {
+    width: 1200px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+/* Container for the Add button below the table */
+.f23-add-row-container {
+    padding: 15px;
+    display: flex;
+    justify-content: flex-start; /* Aligns to the left; change to center if preferred */
+}
+
+.f23-add-btn {
+    background-color: #2e7d32; /* Professional green */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.f23-add-btn:hover {
+    background-color: #1b5e20;
+}
+
+/* Updated Remove button for cleaner look */
+.f23-action-cell {
+    border: none !important;
+}
+
+.f23-remove-btn {
+    background: #ffeded;
+    border: 1px solid #ffcccc;
+    color: #d32f2f;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.2s;
+}
+
+.f23-remove-btn:hover {
+    background: #d32f2f;
+    color: white;
+}
+
+/* Ensure these don't show when printing */
+@media print {
+    .f23-add-row-container, 
+    .f23-col-action, 
+    .f23-action-cell {
+        display: none !important;
+    }
+}

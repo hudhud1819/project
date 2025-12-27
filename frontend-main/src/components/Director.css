@@ -1,0 +1,1343 @@
+/* Director.css - Executive Dashboard Styles */
+
+/* Container & Layout */
+.director-container {
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+  }
+  
+  /* Loading State */
+  .loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+  }
+  
+  .loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Executive Header */
+  .director-header {
+    background: linear-gradient(135deg, #2c3e50 0%, #4a6491 100%);
+    color: white;
+    padding: 25px 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .director-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  }
+  
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+  
+  .director-subtitle {
+    color: #bdc3c7;
+    font-size: 16px;
+    margin-top: 5px;
+  }
+  
+  .executive-alert {
+    background: rgba(231, 76, 60, 0.2);
+    border: 1px solid rgba(231, 76, 60, 0.4);
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    display: inline-block;
+    font-weight: 500;
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.8; }
+    100% { opacity: 1; }
+  }
+  
+  .header-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    backdrop-filter: blur(10px);
+  }
+  
+  .header-badge.executive {
+    background: linear-gradient(135deg, #f39c12 0%, #e74c3c 100%);
+  }
+  
+  /* Executive Info */
+  .executive-info {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .executive-avatar {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-right: 20px;
+    border: 3px solid white;
+  }
+  
+  .executive-details h4 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .executive-role {
+    color: #f39c12;
+    font-weight: 500;
+    margin: 5px 0;
+  }
+  
+  .executive-authority {
+    color: #2ecc71;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .executive-stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+  }
+  
+  .stat-item {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+  }
+  
+  /* Executive Stats Overview */
+  .executive-stats-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .executive-stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .executive-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  }
+  
+  .executive-stat-card.urgent {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: white;
+  }
+  
+  .stat-icon {
+    font-size: 40px;
+    margin-right: 20px;
+  }
+  
+  .stat-icon.departments { color: #3498db; }
+  .stat-icon.employees { color: #2ecc71; }
+  .stat-icon.budget { color: #9b59b6; }
+  .stat-icon.approvals { color: #e74c3c; }
+  
+  .stat-content h3 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .stat-content p {
+    margin: 5px 0;
+    color: #7f8c8d;
+    font-size: 14px;
+  }
+  
+  .stat-trend {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 5px;
+  }
+  
+  .stat-trend.positive {
+    background: rgba(46, 204, 113, 0.1);
+    color: #27ae60;
+  }
+  
+  .stat-alert {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 10px;
+    margin-top: 5px;
+  }
+  
+  /* Executive Dashboard */
+  .executive-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  /* Executive Metrics Grid */
+  .executive-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .executive-metric-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+  }
+  
+  .metric-icon {
+    font-size: 32px;
+    margin-right: 20px;
+  }
+  
+  .metric-details h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .metric-details p {
+    margin: 5px 0;
+    color: #7f8c8d;
+    font-size: 14px;
+  }
+  
+  .executive-progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #ecf0f1;
+    border-radius: 4px;
+    margin-top: 10px;
+    overflow: hidden;
+  }
+  
+  .executive-progress-bar .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2ecc71, #3498db);
+    border-radius: 4px;
+  }
+  
+  /* Section Cards */
+  .section-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .section-card.executive {
+    border-left: 5px solid #3498db;
+  }
+  
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f5f5f5;
+  }
+  
+  .section-header h3 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 20px;
+  }
+  
+  /* Departments Grid */
+  .departments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .department-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+  }
+  
+  .department-card:hover {
+    border-color: #3498db;
+    box-shadow: 0 8px 25px rgba(52, 152, 219, 0.15);
+    transform: translateY(-2px);
+  }
+  
+  .department-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+  }
+  
+  .department-header h4 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 18px;
+  }
+  
+  .department-details {
+    margin-bottom: 15px;
+  }
+  
+  .department-details p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .department-initiatives {
+    margin-bottom: 15px;
+  }
+  
+  .initiative-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  
+  .initiative-tag {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+  }
+  
+  .more-initiatives {
+    background: #f5f5f5;
+    color: #757575;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+  }
+  
+  /* Buttons */
+  .btn-executive-report,
+  .btn-add-initiative,
+  .btn-budget-report,
+  .btn-refresh-approvals,
+  .btn-new-strategy,
+  .btn-report {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .btn-executive-report:hover,
+  .btn-add-initiative:hover,
+  .btn-budget-report:hover,
+  .btn-refresh-approvals:hover,
+  .btn-new-strategy:hover,
+  .btn-report:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+  }
+  
+  .btn-review-department,
+  .btn-review-initiative {
+    background: transparent;
+    color: #3498db;
+    border: 2px solid #3498db;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  .btn-review-department:hover,
+  .btn-review-initiative:hover {
+    background: #3498db;
+    color: white;
+  }
+  
+  /* Strategic Approvals */
+  .strategic-approvals {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .strategic-approval-item {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.3s ease;
+  }
+  
+  .strategic-approval-item:hover {
+    border-color: #3498db;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .approval-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+  }
+  
+  .approval-header h4 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 16px;
+  }
+  
+  .approval-meta {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+  
+  .approval-type,
+  .approval-department,
+  .approval-amount,
+  .approval-days {
+    background: #e9ecef;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #495057;
+  }
+  
+  .approval-amount {
+    background: #d4edda;
+    color: #155724;
+  }
+  
+  .approval-days {
+    background: #fff3cd;
+    color: #856404;
+  }
+  
+  .approval-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .btn-executive-approve,
+  .btn-executive-reject,
+  .btn-executive-review,
+  .btn-executive-delegate {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .btn-executive-approve {
+    background: #28a745;
+    color: white;
+  }
+  
+  .btn-executive-approve:hover {
+    background: #218838;
+  }
+  
+  .btn-executive-reject {
+    background: #dc3545;
+    color: white;
+  }
+  
+  .btn-executive-reject:hover {
+    background: #c82333;
+  }
+  
+  .btn-executive-review {
+    background: #17a2b8;
+    color: white;
+  }
+  
+  .btn-executive-review:hover {
+    background: #138496;
+  }
+  
+  .btn-executive-delegate {
+    background: #6c757d;
+    color: white;
+  }
+  
+  .btn-executive-delegate:hover {
+    background: #5a6268;
+  }
+  
+  /* Performance Badges */
+  .performance-badge {
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .performance-badge.excellent {
+    background: #d4edda;
+    color: #155724;
+  }
+  
+  .performance-badge.good {
+    background: #d1ecf1;
+    color: #0c5460;
+  }
+  
+  .performance-badge.satisfactory {
+    background: #fff3cd;
+    color: #856404;
+  }
+  
+  .performance-badge.needs-improvement {
+    background: #f8d7da;
+    color: #721c24;
+  }
+  
+  /* Impact Badges */
+  .impact-badge {
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+  }
+  
+  /* Strategic Initiatives */
+  .initiatives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .initiative-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+  }
+  
+  .initiative-card:hover {
+    border-color: #9b59b6;
+    box-shadow: 0 8px 25px rgba(155, 89, 182, 0.15);
+  }
+  
+  .initiative-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+  }
+  
+  .initiative-header h4 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 16px;
+  }
+  
+  .initiative-status {
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .initiative-status.in-progress {
+    background: #d1ecf1;
+    color: #0c5460;
+  }
+  
+  .initiative-status.planning {
+    background: #fff3cd;
+    color: #856404;
+  }
+  
+  .initiative-status.completed {
+    background: #d4edda;
+    color: #155724;
+  }
+  
+  .initiative-details {
+    margin-bottom: 15px;
+  }
+  
+  .initiative-details p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .initiative-progress {
+    margin-bottom: 15px;
+  }
+  
+  .progress-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+  }
+  
+  .progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #ecf0f1;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .progress-bar .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3498db, #9b59b6);
+    border-radius: 4px;
+  }
+  
+  /* Executive Decisions */
+  .executive-decisions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .decision-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+  }
+  
+  .decision-icon {
+    font-size: 20px;
+    margin-top: 2px;
+  }
+  
+  .decision-content {
+    flex: 1;
+  }
+  
+  .decision-text {
+    font-size: 14px;
+    color: #2c3e50;
+    font-weight: 500;
+  }
+  
+  .decision-meta {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  
+  .decision-date {
+    font-size: 12px;
+    color: #7f8c8d;
+  }
+  
+  .decision-status {
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .decision-status.implemented {
+    background: #d4edda;
+    color: #155724;
+  }
+  
+  .decision-status.approved {
+    background: #d1ecf1;
+    color: #0c5460;
+  }
+  
+  .decision-status.in-progress {
+    background: #fff3cd;
+    color: #856404;
+  }
+  
+  /* Budget View */
+  .budget-summary {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    margin-top: 20px;
+  }
+  
+  .budget-overview-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .budget-overview-card h4 {
+    margin: 0 0 20px 0;
+    color: #2c3e50;
+  }
+  
+  .budget-totals {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .budget-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+  }
+  
+  .total-label {
+    font-size: 14px;
+    color: #666;
+  }
+  
+  .total-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2c3e50;
+  }
+  
+  .total-value.allocated { color: #28a745; }
+  .total-value.remaining { color: #17a2b8; }
+  .total-value.utilization { color: #9b59b6; }
+  
+  .department-budget-chart {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .department-budget-chart h4 {
+    margin: 0 0 20px 0;
+    color: #2c3e50;
+  }
+  
+  .budget-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .budget-bar-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .dept-name {
+    width: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #495057;
+    text-transform: uppercase;
+  }
+  
+  .budget-bar-container {
+    flex: 1;
+    height: 20px;
+    background: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .budget-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #3498db, #9b59b6);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+  }
+  
+  .dept-amount {
+    width: 120px;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  
+  /* High-Level Approvals */
+  .approvals-dashboard {
+    margin-top: 20px;
+  }
+  
+  .approvals-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .summary-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .summary-card.critical {
+    border-top: 5px solid #e74c3c;
+  }
+  
+  .summary-card.high {
+    border-top: 5px solid #f39c12;
+  }
+  
+  .summary-card.budget {
+    border-top: 5px solid #9b59b6;
+  }
+  
+  .summary-card.policy {
+    border-top: 5px solid #3498db;
+  }
+  
+  .summary-card h4 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+    font-size: 16px;
+  }
+  
+  .summary-count {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 15px 0;
+  }
+  
+  .summary-card.critical .summary-count { color: #e74c3c; }
+  .summary-card.high .summary-count { color: #f39c12; }
+  .summary-card.budget .summary-count { color: #9b59b6; }
+  .summary-card.policy .summary-count { color: #3498db; }
+  
+  .summary-card p {
+    margin: 10px 0 0 0;
+    color: #7f8c8d;
+    font-size: 14px;
+  }
+  
+  /* Executive Approvals Table */
+  .approvals-table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .executive-approvals-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .executive-approvals-table th {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .executive-approvals-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .executive-approvals-table tr:hover {
+    background: #f8f9fa;
+  }
+  
+  .executive-approvals-table tr.priority-critical {
+    border-left: 4px solid #e74c3c;
+  }
+  
+  .executive-approvals-table tr.priority-high {
+    border-left: 4px solid #f39c12;
+  }
+  
+  .approval-type-badge {
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .approval-type-badge.budget {
+    background: #e3f2fd;
+    color: #1976d2;
+  }
+  
+  .approval-type-badge.investment {
+    background: #f3e5f5;
+    color: #7b1fa2;
+  }
+  
+  .approval-type-badge.policy {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .approval-type-badge.strategy {
+    background: #fff3e0;
+    color: #ef6c00;
+  }
+  
+  .approval-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .approval-title {
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  
+  .approval-description {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.4;
+  }
+  
+  .department-cell {
+    padding: 6px 12px;
+    background: #e9ecef;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
+  }
+  
+  .amount-cell {
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  
+  .days-cell .days-badge {
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  
+  .days-cell .days-badge.overdue {
+    background: #f8d7da;
+    color: #721c24;
+  }
+  
+  .approval-actions {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .btn-approve-exec,
+  .btn-reject-exec,
+  .btn-review-exec,
+  .btn-history-exec {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-approve-exec {
+    background: #28a745;
+    color: white;
+  }
+  
+  .btn-approve-exec:hover {
+    background: #218838;
+    transform: scale(1.1);
+  }
+  
+  .btn-reject-exec {
+    background: #dc3545;
+    color: white;
+  }
+  
+  .btn-reject-exec:hover {
+    background: #c82333;
+    transform: scale(1.1);
+  }
+  
+  .btn-review-exec {
+    background: #17a2b8;
+    color: white;
+  }
+  
+  .btn-review-exec:hover {
+    background: #138496;
+    transform: scale(1.1);
+  }
+  
+  .btn-history-exec {
+    background: #6c757d;
+    color: white;
+  }
+  
+  .btn-history-exec:hover {
+    background: #5a6268;
+    transform: scale(1.1);
+  }
+  
+  /* Empty State */
+  .no-approvals {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .empty-state {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .empty-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    opacity: 0.5;
+  }
+  
+  .empty-state h4 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+  }
+  
+  .empty-state p {
+    color: #7f8c8d;
+    margin: 0;
+  }
+  
+  /* Report Actions */
+  .report-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .btn-report {
+    background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .btn-report.quarterly {
+    background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+  }
+  
+  .btn-report.financial {
+    background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+  }
+  
+  .btn-report.performance {
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  }
+  
+  .btn-report.strategic {
+    background: linear-gradient(135deg, #f39c12 0%, #d35400 100%);
+  }
+  
+  .btn-report:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Modal Styles */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+  }
+  
+  .budget-review-modal,
+  .strategy-review-modal {
+    background: white;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  }
+  
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .modal-header h3 {
+    margin: 0;
+    color: #2c3e50;
+  }
+  
+  .modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #7f8c8d;
+    transition: color 0.3s ease;
+  }
+  
+  .modal-close:hover {
+    color: #e74c3c;
+  }
+  
+  .modal-body {
+    padding: 25px;
+  }
+  
+  /* Count Badge */
+  .count-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .count-badge.critical {
+    background: #e74c3c;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1200px) {
+    .budget-summary {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .director-container {
+      padding: 15px;
+    }
+    
+    .executive-stats-overview,
+    .executive-metrics-grid,
+    .departments-grid,
+    .initiatives-grid,
+    .approvals-summary {
+      grid-template-columns: 1fr;
+    }
+    
+    .header-content {
+      flex-direction: column;
+      gap: 15px;
+    }
+    
+    .executive-info {
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+    
+    .executive-avatar {
+      margin-right: 0;
+      margin-bottom: 15px;
+    }
+    
+    .executive-stats {
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    
+    .approval-actions {
+      flex-direction: column;
+    }
+    
+    .approval-actions button {
+      width: 100%;
+    }
+    
+    .section-header {
+      flex-direction: column;
+      gap: 15px;
+      align-items: flex-start;
+    }
+    
+    .report-actions {
+      flex-direction: column;
+    }
+    
+    .btn-report {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .director-header {
+      padding: 20px;
+    }
+    
+    .executive-stat-card {
+      flex-direction: column;
+      text-align: center;
+      padding: 25px 20px;
+    }
+    
+    .stat-icon {
+      margin-right: 0;
+      margin-bottom: 15px;
+    }
+    
+    .executive-metric-card {
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .metric-icon {
+      margin-right: 0;
+      margin-bottom: 15px;
+    }
+    
+    .budget-bar-item {
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    
+    .dept-name {
+      width: 100%;
+    }
+    
+    .budget-bar-container {
+      width: 100%;
+    }
+    
+    .dept-amount {
+      width: 100%;
+      text-align: left;
+    }
+  }

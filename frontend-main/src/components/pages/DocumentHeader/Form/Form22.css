@@ -1,0 +1,118 @@
+.f22-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+/* --- HEADER BOX --- */
+.f22-header-box {
+    width: 1200px;
+    border: 4px solid black; 
+    box-sizing: border-box;
+    margin-bottom: 30px; /* THIS CREATES THE GAP */
+}
+
+.f22-header-box .document-header {
+    border: none !important;
+    width: 100% !important;
+}
+
+/* --- BODY BOX --- */
+.f22-body-box {
+    width: 1200px;
+  /* Restored top border for independence */
+    box-sizing: border-box;
+    position: relative;
+    padding: 50px;
+    min-height: 850px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.f22-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 150px;
+    color: rgba(0,0,0,0.03);
+    font-weight: bold;
+    pointer-events: none;
+}
+
+.f22-content-area {
+    position: relative;
+    z-index: 1;
+    flex-grow: 1;
+}
+
+/* Form Styling */
+.f22-date-row {
+    text-align: right;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.f22-recipient-row {
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+.f22-subject-title {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 24px;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+.f22-letter-text {
+    line-height: 3; /* Increased for better dotted line visibility */
+    font-size: 19px;
+    text-align: justify;
+}
+
+.f22-line-input {
+    border: none;
+    border-bottom: 2px dotted black;
+    outline: none;
+    background: transparent;
+    font-size: 18px;
+    text-align: center;
+    padding: 0 5px;
+}
+
+.f22-w-150 { width: 150px; }
+.f22-w-200 { width: 200px; }
+.f22-w-300 { width: 300px; }
+.f22-w-400 { width: 400px; }
+
+.f22-signature-section {
+    margin-top: 80px;
+    text-align: right;
+    font-size: 19px;
+    font-weight: bold;
+    padding-right: 40px;
+}
+
+/* Instructions */
+.f22-instructions {
+    border-top: 2px solid black;
+    padding-top: 20px;
+    text-align: center;
+    margin-top: auto; /* Pushes to bottom of the 850px container */
+}
+
+.f22-am { font-size: 18px; font-weight: bold; }
+.f22-en { font-size: 12px; margin-top: 5px; text-transform: uppercase; }
+
+.f22-actions {
+    width: 1200px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}

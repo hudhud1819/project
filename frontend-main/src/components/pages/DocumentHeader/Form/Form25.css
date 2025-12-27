@@ -1,0 +1,107 @@
+.f25-page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+
+}
+
+/* Forces both Header and Body to exactly 1200px */
+.f25-fixed-layout {
+    width: 1200px;
+}
+
+.f25-header-wrapper {
+    border: 3px solid black !important;
+    background-color: white;
+    margin-bottom: 30px; /* Space between header and form */
+}
+
+.f25-body-wrapper {
+ 
+    background-color: white;
+    padding: 35px;
+    box-sizing: border-box; /* Ensures padding doesn't add to the 1200px width */
+}
+
+.f25-input-section {
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.f25-dotted-line {
+    border: none;
+    border-bottom: 2px dotted black;
+    width: 400px;
+    margin-left: 10px;
+    outline: none;
+}
+
+.f25-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.f25-table th, .f25-table td {
+    border: 1px solid black;
+    padding: 5px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.f25-table th { background-color: #f2f2f2; }
+
+.f25-table input, .f25-table textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    text-align: center;
+}
+
+.f25-add-row {
+    margin-top: 15px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.f25-approval-block {
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 450px;
+}
+
+.f25-sig-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.f25-sig-input {
+    border: none;
+    border-bottom: 1px dotted black;
+    width: 280px;
+    outline: none;
+}
+
+.f25-footer-note {
+    margin-top: 60px;
+    border-top: 2px solid black;
+    text-align: center;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+.f25-en-note { font-size: 10px; margin-top: 5px; }
+
+.f25-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}

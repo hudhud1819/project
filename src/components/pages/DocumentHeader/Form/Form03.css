@@ -1,0 +1,258 @@
+/*
+ * =========================================================
+ * 1. BASE STYLES AND LAYOUT
+ * =========================================================
+ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.document-template-form-body {
+    background-color: white;
+    /* Simulates the paper size look */
+    max-width: 900px; 
+    margin: 0 auto;
+}
+
+/* Wrapper for body content below the header */
+.body-content-wrapper {
+    padding: 5px 5px 20px 5px; 
+}
+
+/* General table styles for the form */
+.insa-document-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+/* MODIFICATION: Bolder borders for all table cells/headers */
+.insa-document-table, .insa-document-table th, .insa-document-table td {
+    border: 2px solid #000;
+}
+
+.insa-document-table th {
+    padding: 10px 8px;
+    text-align: center;
+    font-weight: 600;
+    background-color: #f8f8f8;
+}
+
+/* Remove default padding for cells that contain inputs */
+.insa-document-table td {
+    padding: 0; 
+    vertical-align: top;
+    height: 35px; 
+}
+
+
+/*
+ * =========================================================
+ * 2. HEADER STYLES (DocumentHeader.js equivalent)
+ * =========================================================
+ */
+.document-header {
+    display: flex;
+    width: 100%;
+    /* MODIFICATION: Bolder border bottom */
+    border-bottom: 2px solid #000; 
+    font-size: 0.85rem;
+    color: #222;
+}
+
+.header-logo-box {
+    width: 18%;
+    /* MODIFICATION: Bolder right border */
+    border-right: 2px solid #000; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    gap: 5px;
+}
+
+.header-logo-box img {
+    max-width: 80%;
+    max-height: 50px;
+    background-color: #eee; 
+    padding: 2px;
+}
+
+.header-main-title {
+    width: 62%;
+    /* MODIFICATION: Bolder right border */
+    border-right: 2px solid #000; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 10px;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.header-main-title h1 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.header-main-title p {
+    margin: 3px 0 0;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.header-info-section {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-cell {
+    padding: 4px 8px;
+    /* MODIFICATION: Bolder border bottom */
+    border-bottom: 2px solid #000;
+    height: calc(100% / 3); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.3;
+}
+
+.info-cell:last-child {
+    border-bottom: none;
+}
+
+.info-cell span {
+    font-weight: 600;
+}
+
+.page-input-header, .date-input-header {
+    font-size: 0.85rem;
+    padding: 1px 3px;
+    margin-top: 2px;
+    border: 1px solid #aaa;
+}
+
+/*
+ * =========================================================
+ * 3. BODY STYLES (Issue History & References)
+ * =========================================================
+ */
+
+/* Boxed Title for Sections - ALREADY BOLDER (2px) */
+.section-title-box {
+    text-align: center;
+    border: 2px solid #000; 
+    border-bottom: none; 
+    padding: 8px;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    font-weight: 800; 
+    background-color: #f0f0f0;
+}
+
+.table-wrapper {
+    margin-bottom: 20px;
+}
+
+/* Issue History Specific Columns */
+.history-table th, .history-table td { text-align: center; }
+.th-issue { width: 10%; }
+.th-originator { width: 25%; }
+.th-effective-date { width: 25%; }
+.th-description { text-align: left; }
+
+/* Reference Documents Specific Columns */
+.th-doc-number { width: 35%; }
+.th-doc-title { text-align: left; }
+
+
+/*
+ * =========================================================
+ * 4. FOOTER LAYOUT (CONTENTS & CONTROL USE)
+ * =========================================================
+ */
+.footer-layout {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    align-items: stretch;
+}
+
+.contents-wrapper { flex: 2; }
+
+.control-use-wrapper { 
+    flex: 1; 
+    /* MODIFICATION: Bolder border */
+    border: 2px solid #000; 
+    display: flex;
+    flex-direction: column;
+}
+
+/* Table border is already covered by the generic .insa-document-table rule */
+.contents-table th, .contents-table td { }
+.th-contents { text-align: left; }
+.th-page { width: 15%; }
+
+/* Add padding back to the static content cells */
+.td-content-title {
+    font-weight: 600;
+    padding: 8px; 
+    height: auto;
+}
+
+.control-use-title {
+    /* MODIFICATION: Bolder border bottom */
+    border-bottom: 2px solid #000;
+    padding: 8px;
+    text-align: center;
+    font-weight: 600;
+    background-color: #f8f8f8;
+    flex-shrink: 0;
+}
+
+.control-use-content {
+    flex-grow: 1;
+    padding: 0;
+}
+
+/*
+ * =========================================================
+ * 5. FORM ELEMENT STYLING
+ * =========================================================
+ */
+
+.form-input {
+    width: 100%;
+    padding: 8px 6px;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-size: 0.9rem;
+    font-family: inherit;
+    background: transparent;
+    text-align: inherit; 
+}
+
+.form-input:focus {
+    background-color: #f0f4f7; 
+}
+
+/* Textarea styling for the large control box */
+.form-textarea {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    resize: none; 
+    font-size: 0.95rem;
+    font-family: inherit;
+}
