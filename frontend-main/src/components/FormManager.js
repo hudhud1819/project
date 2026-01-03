@@ -23,12 +23,124 @@ import Form22 from './pages/DocumentHeader/Form/Form22';
 import Form23 from './pages/DocumentHeader/Form/Form23';
 import Form24 from './pages/DocumentHeader/Form/Form24';
 import Form25 from './pages/DocumentHeader/Form/Form25';
+import Form26 from './pages/DocumentHeader/Form/Form26';
+import Form27 from './pages/DocumentHeader/Form/Form27';
+import Form28 from './pages/DocumentHeader/Form/Form28';
+import Form29 from './pages/DocumentHeader/Form/Form29';
+import Form30 from './pages/DocumentHeader/Form/Form30';
+import Form31 from './pages/DocumentHeader/Form/Form31';
+import Form32 from './pages/DocumentHeader/Form/Form32';
+import Form33 from './pages/DocumentHeader/Form/Form33';
+import Form34 from './pages/DocumentHeader/Form/Form34';
+import Form35 from './pages/DocumentHeader/Form/Form35';
+import Form36 from './pages/DocumentHeader/Form/Form36';
+import Form37 from './pages/DocumentHeader/Form/Form37';
+import Form38 from './pages/DocumentHeader/Form/Form38';
+import Form39 from './pages/DocumentHeader/Form/Form39';
+import Form40 from './pages/DocumentHeader/Form/Form40';
+import Form41 from './pages/DocumentHeader/Form/Form41';
+import Form42 from './pages/DocumentHeader/Form/Form42';
+import Form43 from './pages/DocumentHeader/Form/Form43';
+import Form44 from './pages/DocumentHeader/Form/Form44';
+import Form45 from './pages/DocumentHeader/Form/Form45';
+
+import Form46 from './pages/DocumentHeader/Form/Form46';
+import Form47 from './pages/DocumentHeader/Form/Form47';
+import Form48 from './pages/DocumentHeader/Form/Form48';
+import Form49 from './pages/DocumentHeader/Form/Form49';
+import Form50 from './pages/DocumentHeader/Form/Form50';
+import Form51 from './pages/DocumentHeader/Form/Form51';
+import Form52 from './pages/DocumentHeader/Form/Form52';
+import Form53 from './pages/DocumentHeader/Form/Form53';
+import Form54 from './pages/DocumentHeader/Form/Form54';
+import Form55 from './pages/DocumentHeader/Form/Form55';
+import Form56 from './pages/DocumentHeader/Form/Form56';
+import Form57 from './pages/DocumentHeader/Form/Form57';
+import Form58 from './pages/DocumentHeader/Form/Form58';
+import Form59 from './pages/DocumentHeader/Form/Form59';
+import Form60 from './pages/DocumentHeader/Form/Form60';
 import { formConfigurations } from './form-config';
+
+
+
+// Debug Form32 import specifically
+console.log('=== FORM32 DEBUG ===');
+console.log('Form32 value:', Form32);
+console.log('Form32 type:', typeof Form32);
+console.log('Form32 keys:', Form32 ? Object.keys(Form32) : 'null');
+
+// If Form32 is an empty object, fix it
+let Form32Component = Form32;
+if (Form32 && typeof Form32 === 'object') {
+  if (Object.keys(Form32).length === 0) {
+    console.error('❌ Form32 is an empty object! Creating fallback component');
+    Form32Component = ({ onBack, user, initialData, readOnly }) => (
+      <div className="p-6 bg-white rounded-lg shadow">
+        <h1 className="text-2xl font-bold mb-4">Form 32 - Document Review and Approval</h1>
+        <p className="text-gray-600 mb-4">
+          Document review, approval, and tracking form for quality management system
+        </p>
+        <div className="bg-yellow-50 p-4 rounded border border-yellow-200 mb-4">
+          <p className="text-yellow-700">
+            <strong>Note:</strong> This form is currently using a fallback component. 
+            Please check Form32.js for proper implementation.
+          </p>
+        </div>
+        <div className="space-y-4">
+          <div>
+            <label className="block text-sm font-medium mb-1">Document Title</label>
+            <input 
+              type="text" 
+              className="w-full p-2 border rounded"
+              placeholder="Enter document title"
+              disabled={readOnly}
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium mb-1">Review Comments</label>
+            <textarea 
+              className="w-full p-2 border rounded"
+              rows="3"
+              placeholder="Enter review comments"
+              disabled={readOnly}
+            />
+          </div>
+          <div>
+            <label className="block text-sm font-medium mb-1">Approval Status</label>
+            <select className="w-full p-2 border rounded" disabled={readOnly}>
+              <option value="pending">Pending</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+            </select>
+          </div>
+        </div>
+        <div className="mt-6 flex gap-3">
+          <button 
+            onClick={onBack}
+            className="px-4 py-2 bg-gray-600 text-white rounded hover:bg-gray-700"
+          >
+            Cancel
+          </button>
+          <button 
+            className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
+            disabled={readOnly}
+          >
+            {readOnly ? 'View Only' : 'Submit Review'}
+          </button>
+        </div>
+      </div>
+    );
+  } else if (Form32.default) {
+    // If it's an object with a default export
+    console.log('✅ Form32 has default export, using it');
+    Form32Component = Form32.default;
+  }
+}
 
 // Form components mapping
 export const formComponents = {
   'form-1': Form01,
-  'form-01': Form01, // Also map form-01 for consistency
+  'form-01': Form01,
   'form-2': Form02,
   'form-3': Form03,
   'form-4': Form04,
@@ -52,6 +164,41 @@ export const formComponents = {
   'form-23': Form23,
   'form-24': Form24,
   'form-25': Form25,
+  'form-26': Form26,
+  'form-27': Form27,
+  'form-28': Form28,
+  'form-29': Form29,
+  'form-30': Form30,
+  'form-31': Form31,
+  'form-32': Form32Component, // Use the fixed Form32
+  'form-33': Form33,
+  'form-34': Form34,
+  'form-35': Form35,
+  'form-36': Form36,
+  'form-37': Form37,
+  'form-38': Form38,
+  'form-39': Form39,
+  'form-40': Form40,
+  'form-41': Form41,
+  'form-42': Form42,
+  'form-43': Form43,
+  'form-44': Form44,
+  'form-45': Form45,
+  'form-46': Form46,
+  'form-47': Form47,
+  'form-48': Form48,
+  'form-49': Form49,
+  'form-50': Form50,
+  'form-51': Form51,
+  'form-52': Form52,
+  'form-53': Form53,
+  'form-54': Form54,
+  'form-55': Form55,
+  'form-56': Form56,
+  'form-57': Form57,
+  'form-58': Form58,
+  'form-59': Form59,
+  'form-60': Form60,
 };
 
 // Category group configuration
@@ -64,15 +211,26 @@ export const categoryGroups = [
   { id: 'finance', name: 'Finance Forms', icon: '💰', description: 'Financial and budget approval forms' }
 ];
 
-// Generate forms from configuration
+// Generate forms from configuration - FIXED VERSION
 export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEND_URL) => {
   const forms = [];
+  const addedFormIds = new Set(); // Track which form IDs we've already added
   
-  // Generate forms from configurations
+  // Helper function to add form only if not already added
+  const addFormIfNotExists = (form) => {
+    if (!addedFormIds.has(form.id)) {
+      forms.push(form);
+      addedFormIds.add(form.id);
+    } else {
+      console.warn(`⚠️ Skipping duplicate form: ${form.id}`);
+    }
+  };
+  
+  // 1. Generate forms from configurations
   Object.entries(formConfigurations).forEach(([formId, config]) => {
     const formComponent = formComponents[formId];
     
-    forms.push({
+    addFormIfNotExists({
       id: formId,
       name: config.name,
       description: config.description,
@@ -94,10 +252,9 @@ export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEN
     });
   });
 
-  // Add Form20 if not already in configurations
-  const form20Exists = forms.some(form => form.id === 'form-20');
-  if (!form20Exists && formComponents['form-20']) {
-    forms.push({
+  // 2. Add additional forms only if they don't already exist
+  const additionalForms = [
+    {
       id: 'form-20',
       name: 'Root Cause Analysis Form',
       description: 'Perform 5 Whys analysis for non-conformities and issues',
@@ -117,12 +274,8 @@ export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEN
         backendUrl: BACKEND_URL
       },
       component: formComponents['form-20']
-    });
-  }
-
-  // Add forms 14, 15, 16, 17 that have components but might not be in configurations
-  if (formComponents['form-14'] && !forms.some(form => form.id === 'form-14')) {
-    forms.push({
+    },
+    {
       id: 'form-14',
       name: 'Form 14 - Service Request Form',
       description: 'Service request and delivery tracking form',
@@ -142,11 +295,8 @@ export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEN
         backendUrl: BACKEND_URL
       },
       component: formComponents['form-14']
-    });
-  }
-
-  if (formComponents['form-15'] && !forms.some(form => form.id === 'form-15')) {
-    forms.push({
+    },
+    {
       id: 'form-15',
       name: 'Form 15 - Corrective Action Plan',
       description: 'Track and manage corrective actions for non-conformities',
@@ -166,11 +316,8 @@ export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEN
         backendUrl: BACKEND_URL
       },
       component: formComponents['form-15']
-    });
-  }
-
-  if (formComponents['form-16'] && !forms.some(form => form.id === 'form-16')) {
-    forms.push({
+    },
+    {
       id: 'form-16',
       name: 'Form 16 - Internal Audit Program',
       description: 'Annual internal audit schedule and program',
@@ -190,11 +337,8 @@ export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEN
         backendUrl: BACKEND_URL
       },
       component: formComponents['form-16']
-    });
-  }
-
-  if (formComponents['form-17'] && !forms.some(form => form.id === 'form-17')) {
-    forms.push({
+    },
+    {
       id: 'form-17',
       name: 'Form 17 - Internal Quality Audit Plan',
       description: 'Plan and schedule internal quality audits',
@@ -214,140 +358,171 @@ export const generateForms = (currentUser, handleBackFromCustomComponent, BACKEN
         backendUrl: BACKEND_URL
       },
       component: formComponents['form-17']
-    });
-  }
+    }
+  ];
 
-  // Add more forms to General category (starting from Form 8)
+  additionalForms.forEach(addFormIfNotExists);
+
+  // 3. Add "coming soon" placeholder forms only if they don't already exist
+  // Skip form-8 and form-9 if they're already in formConfigurations
   for (let i = 8; i <= 9; i++) {
-    forms.push({
-      id: `form-${i}`,
-      name: `Form ${i}`,
-      description: `Form ${i} - General purpose form with standard workflow`,
-      category: 'General',
-      categoryGroup: 'general',
-      icon: '📄',
-      priorityOptions: i % 2 === 0,
-      department: 'all',
-      comingSoon: true,
-      fields: [],
-      config: {
-        id: `form-${i}`,
+    const formId = `form-${i}`;
+    if (!addedFormIds.has(formId)) {
+      addFormIfNotExists({
+        id: formId,
         name: `Form ${i}`,
-        description: `Form ${i} description`
-      },
-      component: null
-    });
+        description: `Form ${i} - General purpose form with standard workflow`,
+        category: 'General',
+        categoryGroup: 'general',
+        icon: '📄',
+        priorityOptions: i % 2 === 0,
+        department: 'all',
+        comingSoon: true,
+        fields: [],
+        config: {
+          id: formId,
+          name: `Form ${i}`,
+          description: `Form ${i} description`
+        },
+        component: null
+      });
+    }
   }
   
-  // QA Forms (all coming soon - starting from QA Form 1, but skip if we already have Form20)
+  // QA Forms - skip if already exist
   for (let i = 1; i <= 4; i++) {
-    if (i === 1) continue; // Skip QA Form 1 since we have Form20 as the main QA form
-    
-    forms.push({
-      id: `qa-form-${i}`,
-      name: `QA Form ${i}`,
-      description: `QA Form ${i} - Quality assurance and testing form`,
-      category: 'QA',
-      categoryGroup: 'qa',
-      icon: '✅',
-      priorityOptions: true,
-      department: 'QA',
-      comingSoon: true,
-      fields: [],
-      config: {
-        id: `qa-form-${i}`,
+    const formId = `qa-form-${i}`;
+    if (!addedFormIds.has(formId)) {
+      addFormIfNotExists({
+        id: formId,
         name: `QA Form ${i}`,
-        description: `QA Form ${i} description`
-      },
-      component: null
-    });
+        description: `QA Form ${i} - Quality assurance and testing form`,
+        category: 'QA',
+        categoryGroup: 'qa',
+        icon: '✅',
+        priorityOptions: true,
+        department: 'QA',
+        comingSoon: true,
+        fields: [],
+        config: {
+          id: formId,
+          name: `QA Form ${i}`,
+          description: `QA Form ${i} description`
+        },
+        component: null
+      });
+    }
   }
   
   // More HR Forms (coming soon)
   for (let i = 2; i <= 4; i++) {
-    forms.push({
-      id: `hr-form-${i}`,
-      name: `HR Form ${i}`,
-      description: `HR Form ${i} - Human resources and personnel management`,
-      category: 'HR',
-      categoryGroup: 'hr',
-      icon: '👥',
-      priorityOptions: i % 2 === 0,
-      department: 'HR',
-      comingSoon: true,
-      fields: [],
-      config: {
-        id: `hr-form-${i}`,
+    const formId = `hr-form-${i}`;
+    if (!addedFormIds.has(formId)) {
+      addFormIfNotExists({
+        id: formId,
         name: `HR Form ${i}`,
-        description: `HR Form ${i} description`
-      },
-      component: null
-    });
+        description: `HR Form ${i} - Human resources and personnel management`,
+        category: 'HR',
+        categoryGroup: 'hr',
+        icon: '👥',
+        priorityOptions: i % 2 === 0,
+        department: 'HR',
+        comingSoon: true,
+        fields: [],
+        config: {
+          id: formId,
+          name: `HR Form ${i}`,
+          description: `HR Form ${i} description`
+        },
+        component: null
+      });
+    }
   }
   
   // AI Forms (all coming soon)
   for (let i = 1; i <= 4; i++) {
-    forms.push({
-      id: `ai-form-${i}`,
-      name: `AI Form ${i}`,
-      description: `AI Form ${i} - Artificial intelligence and machine learning requests`,
-      category: 'AI',
-      categoryGroup: 'ai',
-      icon: '🤖',
-      priorityOptions: true,
-      department: 'AI',
-      comingSoon: true,
-      fields: [],
-      config: {
-        id: `ai-form-${i}`,
+    const formId = `ai-form-${i}`;
+    if (!addedFormIds.has(formId)) {
+      addFormIfNotExists({
+        id: formId,
         name: `AI Form ${i}`,
-        description: `AI Form ${i} description`
-      },
-      component: null
-    });
+        description: `AI Form ${i} - Artificial intelligence and machine learning requests`,
+        category: 'AI',
+        categoryGroup: 'ai',
+        icon: '🤖',
+        priorityOptions: true,
+        department: 'AI',
+        comingSoon: true,
+        fields: [],
+        config: {
+          id: formId,
+          name: `AI Form ${i}`,
+          description: `AI Form ${i} description`
+        },
+        component: null
+      });
+    }
   }
   
   // Finance Forms (all coming soon)
   for (let i = 1; i <= 4; i++) {
-    forms.push({
-      id: `finance-form-${i}`,
-      name: `Finance Form ${i}`,
-      description: `Finance Form ${i} - Financial requests and budget approvals`,
-      category: 'Finance',
-      categoryGroup: 'finance',
-      icon: '💰',
-      priorityOptions: i % 2 === 0,
-      department: 'Finance',
-      comingSoon: true,
-      fields: [],
-      config: {
-        id: `finance-form-${i}`,
+    const formId = `finance-form-${i}`;
+    if (!addedFormIds.has(formId)) {
+      addFormIfNotExists({
+        id: formId,
         name: `Finance Form ${i}`,
-        description: `Finance Form ${i} description`
-      },
-      component: null
-    });
+        description: `Finance Form ${i} - Financial requests and budget approvals`,
+        category: 'Finance',
+        categoryGroup: 'finance',
+        icon: '💰',
+        priorityOptions: i % 2 === 0,
+        department: 'Finance',
+        comingSoon: true,
+        fields: [],
+        config: {
+          id: formId,
+          name: `Finance Form ${i}`,
+          description: `Finance Form ${i} description`
+        },
+        component: null
+      });
+    }
   }
   
   // Security Forms (coming soon)
   for (let i = 1; i <= 3; i++) {
-    forms.push({
-      id: `security-form-${i}`,
-      name: `Security Form ${i}`,
-      description: `Security Form ${i} - Security and compliance forms`,
-      category: 'Security',
-      categoryGroup: 'security',
-      icon: '🔒',
-      priorityOptions: true,
-      department: 'Security',
-      comingSoon: true,
-      fields: [],
-      config: {
-        id: `security-form-${i}`,
+    const formId = `security-form-${i}`;
+    if (!addedFormIds.has(formId)) {
+      addFormIfNotExists({
+        id: formId,
         name: `Security Form ${i}`,
-        description: `Security Form ${i} description`
-      },
-      component: null
+        description: `Security Form ${i} - Security and compliance forms`,
+        category: 'Security',
+        categoryGroup: 'security',
+        icon: '🔒',
+        priorityOptions: true,
+        department: 'Security',
+        comingSoon: true,
+        fields: [],
+        config: {
+          id: formId,
+          name: `Security Form ${i}`,
+          description: `Security Form ${i} description`
+        },
+        component: null
+      });
+    }
+  }
+  
+  console.log(`✅ Generated ${forms.length} unique forms`);
+  
+  // Check for Form32 specifically
+  const form32 = forms.find(f => f.id === 'form-32');
+  if (form32) {
+    console.log('Form32 in generated forms:', {
+      component: form32.component,
+      type: typeof form32.component,
+      isFunction: typeof form32.component === 'function'
     });
   }
   
@@ -384,6 +559,11 @@ export const handleFormSelect = (formConfig, setSelectedComponent, currentUser, 
   
   // Check if this form has a custom component
   if (formConfig.component) {
+    console.log(`Loading form: ${formConfig.id}`, {
+      component: formConfig.component,
+      type: typeof formConfig.component
+    });
+    
     // Add CSS to hide sidebar and header when form is open
     document.body.classList.add('form-full-page-mode');
     
@@ -529,7 +709,7 @@ export const getQuickAccessForms = (forms, favoriteForms, count = 4) => {
 };
 
 // Default export
-export default {
+const FormManager = {
   formComponents,
   categoryGroups,
   generateForms,
@@ -546,3 +726,5 @@ export default {
   toggleFavorite,
   getQuickAccessForms
 };
+
+export default FormManager;

@@ -1,0 +1,93 @@
+.f31-document-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.f31-master-layout {
+    width: 1200px; /* Aligns with Header and Footer */
+}
+
+.f31-document-body {
+    border: none !important; /* Container border removed as requested */
+    padding: 0; 
+    box-sizing: border-box;
+    width: 100%;
+    background-color: white;
+}
+
+.f31-plan-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    border: 2px solid black; /* The table itself keeps the border */
+}
+
+.f31-plan-table th, .f31-plan-table td {
+    border: 1px solid black;
+    padding: 0;
+}
+
+.f31-plan-table th {
+    padding: 12px;
+    font-size: 14px;
+    background-color: #ffffff;
+    font-weight: bold;
+}
+
+.f31-action-header {
+    width: 70px;
+}
+
+.f31-action-cell {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.f31-input {
+    width: 100%;
+    min-height: 45px;
+    border: none;
+    outline: none;
+    resize: none;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+    display: block;
+    text-align: center;
+}
+
+.f31-remove-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+
+.f31-add-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.f31-standard-warning {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 12px;
+    font-weight: bold;
+}

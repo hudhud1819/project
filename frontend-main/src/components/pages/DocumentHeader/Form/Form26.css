@@ -1,0 +1,128 @@
+.f26-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+    background-color: #fff;
+}
+
+.f26-layout-1200 {
+    width: 1200px;
+}
+
+.f26-header-outer {
+    border: 3px solid black !important;
+    margin-bottom: 25px;
+}
+
+
+
+.f26-metadata-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.f26-input-row {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.f26-split-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.f26-dot-line {
+    border: none;
+    border-bottom: 1px dashed black;
+    outline: none;
+    padding: 4px 0;
+}
+
+.f26-attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.f26-attendance-table th, .f26-attendance-table td {
+    border: 1px solid black;
+    padding: 6px;
+    font-size: 11px;
+    text-align: center;
+}
+
+.f26-attendance-table th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+}
+
+.f26-attendance-table input {
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+/* New Column Styles */
+.f26-remove-column {
+    width: 60px;
+    background-color:white !important;
+}
+
+.f26-remove-cell {
+    background-color: #fffafa;
+}
+
+.f26-x-btn {
+    background: white;
+    color:#e74c3c;
+    border: none;
+    border-radius: 3px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.f26-table-actions {
+    margin-top: 15px;
+}
+
+.f26-add-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.f26-bottom-disclaimer {
+    margin-top: 60px;
+    border-top: 2px solid black;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.f26-en-footer {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.f26-footer-nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+@media print {
+    /* Hide the remove column and add button when printing */
+    .f26-remove-column, .f26-remove-cell, .f26-table-actions {
+        display: none !important;
+    }
+}

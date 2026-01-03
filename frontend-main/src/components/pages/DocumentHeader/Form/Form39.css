@@ -1,0 +1,113 @@
+.f39-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.f39-container-fixed {
+    width: 1200px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.f39-body-content {
+    padding: 40px;
+}
+
+.f39-meta-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.f39-dash-line {
+    border: none;
+    border-bottom: 1px dashed #000;
+    width: 300px;
+    outline: none;
+    padding-left: 10px;
+    background: transparent;
+}
+
+.f39-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+.f39-table th, .f39-table td {
+    border: 1px solid #000;
+    padding: 0;
+    height: 35px;
+}
+
+.f39-table th {
+    font-size: 13px;
+    font-weight: normal;
+    background: #fff;
+}
+
+.f39-table input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 0 5px;
+    font-size: 13px;
+}
+
+.f39-sn-cell {
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Paragraph styling for unified text */
+.f39-acceptance-paragraph {
+    margin-top: 50px;
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+.f39-inline-dash {
+    border: none;
+    border-bottom: 1px dashed #000;
+    width: 200px;
+    margin: 0 5px;
+    text-align: center;
+    outline: none;
+    background: transparent;
+}
+
+.f39-footer-signature {
+    margin-top: 80px;
+    float: right;
+    width: 350px;
+    text-align: center;
+}
+
+.f39-sig-line {
+    border-bottom: 1px dashed #000;
+    margin-bottom: 5px;
+}
+
+.f39-sig-title {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.f39-bottom-disclaimer {
+    clear: both;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 20px;
+    border-top: 1px solid #000;
+}
+
+@media print {
+    .f39-wrapper { padding: 0; }
+    .f39-container-fixed { border: none; width: 100%; }
+}

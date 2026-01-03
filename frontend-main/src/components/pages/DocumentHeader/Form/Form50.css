@@ -1,0 +1,110 @@
+.f50-document-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #f4f4f;
+}
+
+.f50-master-layout {
+    width: 1200px;
+    background: white;
+    ;
+  
+}
+
+.f50-document-body {
+    padding: 40px;
+    min-height: 850px;
+}
+
+.f50-part-banner {
+    border: 1px solid #000;
+    text-align: center;
+    font-weight: bold;
+    padding: 8px;
+    margin-bottom: 30px;
+    background: #fff;
+    font-size: 14px;
+}
+
+/* Header Alignment */
+.f50-meta-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+
+.f50-meta-right {
+    width: 300px;
+}
+
+.f50-input-row {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 15px;
+}
+
+.f50-input-row label {
+    margin-right: 10px;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.f50-bottom-line, .f50-line-wrapper input {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.f50-line-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.f50-sub-label {
+    font-size: 9px;
+    text-align: right;
+    margin-top: 2px;
+}
+
+/* Text Area with simulated lines */
+.f50-lined-area {
+    width: 100%;
+    border: none;
+    background-image: linear-gradient(transparent, transparent 29px, #000 30px);
+    background-size: 100% 30px;
+    line-height: 30px;
+    outline: none;
+    resize: none;
+    font-family: inherit;
+    margin-top: 10px;
+}
+
+/* Signature Layouts */
+.f50-sig-block, .f50-triple-sig {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.f50-sig-field {
+    display: flex;
+    align-items: flex-end;
+    width: 45%;
+}
+
+.f50-triple-sig .f50-sig-field {
+    width: 30%;
+}
+
+.f50-instruction-footer {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 20px;
+    border-top: 1px solid #000;
+}

@@ -1,0 +1,119 @@
+.f36-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.f36-container-fixed {
+    width: 1200px; /* Aligns with header */
+    background: #fff;
+ 
+}
+
+.f36-body-content {
+    padding: 40px;
+}
+
+.f36-block-wrapper {
+    margin-bottom: 50px;
+}
+
+.f36-entry-controls {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+    background: #eee;
+    border: 1px solid #000;
+    border-bottom: none;
+    font-weight: bold;
+}
+
+.f36-remove-btn {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Vertical Table Structure */
+.f36-master-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.f36-master-table td {
+    border: 1px solid #000;
+    vertical-align: top;
+    padding: 0;
+}
+
+.f36-num {
+    width: 60px;
+    text-align: center;
+    vertical-align: middle !important;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.f36-side-label {
+    width: 220px;
+    padding: 10px !important;
+    font-weight: bold;
+    background: #fdfdfd;
+}
+
+/* Inner Split Rows for Sections 1 and 8 */
+.f36-inner-row {
+    display: flex;
+    min-height: 40px;
+}
+
+.f36-inner-label {
+    width: 280px;
+    padding: 8px;
+    font-size: 13px;
+    border-right: 1px solid #000;
+}
+
+.f36-inner-input {
+    flex-grow: 1;
+}
+
+.border-top { border-top: 1px solid #000; }
+
+textarea, input[type="text"] {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: none;
+    display: block;
+    box-sizing: border-box;
+}
+
+.f36-add-btn {
+    margin: 20px 0;
+    padding: 10px 20px;
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.f36-compiled-by {
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+.f36-compiled-by div { margin-bottom: 15px; }
+
+@media print {
+    .no-print { display: none; }
+    .f36-wrapper { padding: 0; }
+    .f36-container-fixed { border: none; }
+}

@@ -1,0 +1,116 @@
+.f54-master-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f0f2f5;
+}
+
+.f54-paper {
+    width: 850px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.f54-content-area {
+    padding: 40px 60px;
+}
+
+/* Reference Dots Styling [cite: 49] */
+.f54-header-dots {
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+.f54-dot-input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px dotted #000;
+    outline: none;
+    margin-bottom: 10px;
+    background: transparent;
+}
+
+.f54-dot-input.small {
+    width: 120px;
+}
+
+/* ID Section */
+.f54-id-section {
+    margin-bottom: 25px;
+}
+
+.f54-row {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 15px;
+}
+
+.f54-label {
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 10px;
+    white-space: nowrap;
+}
+
+.f54-dash-input {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px dashed #000;
+    outline: none;
+}
+
+/* Testimony Area Styled with Dotted Lines [cite: 49] */
+.f54-testimony-container {
+    margin-top: 30px;
+}
+
+.f54-testimony-dotted {
+    width: 100%;
+    border: none;
+    background-image: linear-gradient(to right, #000 10%, rgba(255, 255, 255, 0) 0%);
+    background-position: bottom;
+    background-size: 5px 1px;
+    background-repeat: repeat-x;
+    line-height: 2.5em; /* Matches the document spacing [cite: 49] */
+    padding-bottom: 5px;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+    background-attachment: local;
+}
+
+/* Footer Section [cite: 50] */
+.f54-footer-sig-block {
+    margin-top: 60px;
+}
+
+.f54-date-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+
+.f54-sig-grid {
+    display: flex;
+    justify-content: space-between;
+}
+
+.f54-sig-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+}
+
+.f54-sig-item span {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.f54-bottom-note {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 20px;
+    border-top: 1px solid #000;
+}

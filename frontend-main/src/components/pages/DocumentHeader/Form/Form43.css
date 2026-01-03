@@ -1,0 +1,117 @@
+.f43-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.f43-container-fixed {
+    width: 1100px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.f43-body-content {
+    padding: 30px;
+}
+
+.f43-main-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+.f43-main-table td {
+    border: 1px solid #000;
+    padding: 8px;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+.f43-label-cell {
+    background-color: #fff;
+    width: 25%;
+}
+
+.f43-section-header {
+    text-align: center;
+    font-weight: normal;
+    background-color: #fff;
+}
+
+.f43-period-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.f43-period-input {
+    border: none;
+    border-bottom: 1px dotted #000;
+    width: 100px;
+    text-align: center;
+}
+
+.f43-main-table input[type="text"] {
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+.f43-textarea-cell textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.f43-note-prefix {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+/* Signatures */
+.f43-sig-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.f43-sig-column {
+    width: 45%;
+}
+
+.f43-sig-title {
+    text-decoration: underline;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.f43-sig-row {
+    display: flex;
+    margin-bottom: 12px;
+    align-items: flex-end;
+}
+
+.f43-sig-row span {
+    margin-right: 10px;
+    min-width: 50px;
+}
+
+.f43-sig-dash {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px dashed #000;
+    outline: none;
+    background: transparent;
+}
+
+.f43-bottom-disclaimer {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 20px;
+    border-top: 1px solid #000;
+}

@@ -1,0 +1,46 @@
+.f34-container { display: flex; flex-direction: column; align-items: center; padding: 20px 0; }
+.f34-master-layout { width: 1200px; }
+.f34-instruction { text-align: center; font-weight: bold; margin: 15px 0; font-size: 1.1em; }
+.f34-section-title { font-weight: bold; text-decoration: underline; margin: 20px 0 5px 0; font-size: 14px; }
+
+.f34-header-grid, .f34-table { width: 100%; border-collapse: collapse; border: 1px solid black; }
+.f34-header-grid td, .f34-table th, .f34-table td { border: 1px solid black; padding: 8px; vertical-align: top; }
+
+.f34-label-cell { background-color: #f2f2f2; font-weight: bold; width: 180px; }
+.f34-table th { background-color: white; font-size: 13px; text-align: left; }
+
+.f34-table input, .f34-table textarea, .f34-header-grid input, .f34-header-grid textarea { 
+    width: 100%; border: none; outline: none; background: transparent; font-family: inherit; font-size: 13px; resize: none;
+}
+.f34-table textarea { min-height: 80px; }
+
+.f34-checkbox-group { display: flex; flex-direction: column; gap: 10px; font-size: 12px; }
+.f34-sub-header td { font-weight: bold; font-size: 13px; }
+
+.f34-bottom-grid { border: 1px solid black; margin-top: 20px; }
+.f34-info-row { display: flex; border-bottom: 1px solid black; }
+.f34-info-row:last-child { border-bottom: none; }
+.f34-info-row label { width: 300px; padding: 10px; border-right: 1px solid black; font-weight: bold; font-size: 13px; }
+.f34-info-row input { flex: 1; padding: 10px; border: none; outline: none; }
+
+.f34-signature-box { margin-top: 40px; font-size: 14px; }
+.f34-sig-line { margin-bottom: 15px; }
+
+.f34-page-btn { 
+    margin-top: 20px; padding: 10px 20px; background: #2c3e50; color: white; border: none; border-radius: 4px; cursor: pointer; 
+}
+.f34-merged-label {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle !important;
+    padding: 10px;
+    border-right: 1px solid black;
+}
+
+.f34-inner-bold {
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 13px;
+    text-decoration: underline;
+}

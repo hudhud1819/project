@@ -3,7 +3,7 @@ import DocumentHeader from '../../DocumentHeader/DocumentHeader';
 import FormFooter from '../../DocumentHeader/FormFooter';
 import './Form05.css';
 
-const Form05 = ({ user, onBack, backendUrl = 'http://localhost:5001', editMode = false, requestId }) => {
+const Form05 = ({ user, onBack, backendUrl = '/api', editMode = false, requestId }) => {
     const [submitting, setSubmitting] = useState(false);
     const [errors, setErrors] = useState({});
     const [touchedRows, setTouchedRows] = useState({});
@@ -541,7 +541,7 @@ const Form05 = ({ user, onBack, backendUrl = 'http://localhost:5001', editMode =
             } else if (error.message.includes('Failed to fetch')) {
                 errorMessage += '🔌 Cannot connect to backend server.\n';
                 errorMessage += 'Make sure:\n';
-                errorMessage += '1. Backend is running on port 5001\n';
+               errorMessage += '1. Backend is running on port 5000\n';
                 errorMessage += '2. No firewall blocking the connection\n';
                 errorMessage += '3. Check browser console for CORS errors\n';
                 errorMessage += '\nTry: npm start in backend folder';

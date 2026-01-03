@@ -106,8 +106,7 @@ const Form02 = ({ onBack, user }) => {
       };
 
       // Send to backend
-      const response = await fetch('http://localhost:5001/api/requests', {
-        method: 'POST',
+     const response = await fetch('/api/requests', {
         headers: {
           'Content-Type': 'application/json',
         },

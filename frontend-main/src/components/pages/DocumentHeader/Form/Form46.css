@@ -1,0 +1,137 @@
+.f46-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background: #f5f5f5;
+    padding: 40px 0;
+}
+
+.f46-container-fixed {
+    width: 1100px;
+}
+
+.f46-page {
+    background: #fff;
+    border: 1px solid #000;
+    margin-bottom: 30px;
+    min-height: 1000px;
+    display: flex;
+    flex-direction: column;
+}
+
+.f46-body {
+    padding: 40px;
+    flex-grow: 1;
+}
+
+.f46-dept-row {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.f46-dash-input {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px dashed #000;
+    margin-left: 10px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Page 1 Specifics */
+.f46-obj-item {
+    margin-bottom: 25px;
+}
+
+.f46-obj-label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.f46-obj-input-wrapper {
+    display: flex;
+    align-items: flex-start;
+}
+
+.f46-bullet {
+    margin-right: 15px;
+    font-size: 18px;
+    padding-top: 5px;
+}
+
+.f46-obj-input-wrapper textarea {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px solid #eee;
+    resize: none;
+    outline: none;
+    font-family: inherit;
+}
+
+/* Page 2 Specifics */
+.f46-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.f46-table th, .f46-table td {
+    border: 1px solid #000;
+    padding: 5px;
+    font-size: 13px;
+    vertical-align: top;
+}
+
+.f46-table textarea {
+    width: 100%;
+    min-height: 60px;
+    border: none;
+    resize: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.f46-table input {
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+.f46-remove-btn {
+    color: red;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.f46-add-btn {
+    margin-top: 10px;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+.f46-page-divider {
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    color: #666;
+    border: 2px dashed #ccc;
+    margin: 20px 0;
+}
+
+.f46-page-footer-disclaimer {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 15px;
+    border-top: 1px solid #000;
+}
+
+@media print {
+    .no-print { display: none; }
+    .f46-wrapper { padding: 0; background: none; }
+    .f46-page { margin: 0; border: none; page-break-after: always; }
+}

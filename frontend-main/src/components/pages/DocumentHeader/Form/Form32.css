@@ -1,0 +1,99 @@
+.f32-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.f32-master-layout {
+    width: 1200px;
+}
+
+.f32-meeting-title-row {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.f32-title-input {
+    border: none;
+    border-bottom: 1px solid black;
+    width: 100px;
+    text-align: center;
+    outline: none;
+}
+
+/* Table styling to divide columns horizontally */
+.f32-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ensures specific widths are respected */
+}
+
+.f32-table th, .f32-table td {
+    border: 1px solid black;
+    padding: 0;
+    vertical-align: top;
+}
+
+.f32-table th {
+    background-color: #f9f9f9;
+    padding: 10px 5px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.f32-sn-cell {
+    text-align: center;
+    padding-top: 12px !important;
+    font-size: 14px;
+}
+
+/* Input area styling */
+.f32-cell-input {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    outline: none;
+    padding: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 13px;
+    resize: none;
+    display: block;
+}
+
+/* Action column styling inside the table */
+.f32-action-cell {
+    text-align: center;
+    vertical-align: middle !important;
+    background-color: #fcfcfc;
+}
+
+.f32-remove-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s;
+}
+
+.f32-remove-btn:hover {
+    background: #c0392b;
+}
+
+.f32-add-btn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}

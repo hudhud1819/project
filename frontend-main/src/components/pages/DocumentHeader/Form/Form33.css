@@ -1,0 +1,80 @@
+.f33-document-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.f33-master-layout {
+    width: 1200px; /* Maintains strict 1200px width */
+}
+
+.f33-main-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ensures the columns divide correctly */
+    border: 1px solid black;
+}
+
+.f33-main-table th, .f33-main-table td {
+    border: 1px solid black;
+    padding: 0;
+    vertical-align: top;
+}
+
+.f33-main-table th {
+    padding: 10px 5px;
+    font-size: 13px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.f33-cell-input {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    outline: none;
+    padding: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 12px;
+    resize: none;
+    display: block;
+}
+
+/* Action column is now fully integrated with table borders */
+.f33-action-cell {
+    text-align: center;
+    vertical-align: middle !important;
+}
+
+.f33-remove-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.f33-add-btn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.f33-standard-warning {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 11px;
+    font-weight: bold;
+}

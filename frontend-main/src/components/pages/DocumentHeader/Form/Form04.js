@@ -208,8 +208,7 @@ const Form4 = ({ user, onBack, editMode, existingData, duplicateData, requestId,
 
     return (
         <div className="f4-document-container">
-            {/* Watermark as seen in image 44.jpg */}
-            <div className="f4-watermark">APPROVED</div>
+         
 
             
 

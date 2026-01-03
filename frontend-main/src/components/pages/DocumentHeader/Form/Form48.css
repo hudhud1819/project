@@ -1,0 +1,120 @@
+.f48-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.f48-container-fixed {
+    width: 1200px; /* Increased width to accommodate separated name columns */
+    background: #fff;
+ 
+}
+
+.f48-body-content {
+    padding: 30px;
+}
+
+/* Metadata Styling with Dashed Lines */
+.f48-meta-section {
+    margin-bottom: 25px;
+}
+
+.f48-meta-row, .f48-sig-box {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+
+.f48-dashed-wrapper {
+    position: relative;
+    flex-grow: 1;
+    margin-left: 10px;
+}
+
+.f48-dashed-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    z-index: 2;
+    position: relative;
+}
+
+.f48-line {
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    right: 0;
+    border-bottom: 1px dashed #000;
+    z-index: 1;
+}
+
+/* Table Design */
+.f48-attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.f48-attendance-table th, .f48-attendance-table td {
+    border: 1px solid #000;
+    font-size: 11px;
+    padding: 2px;
+    height: 35px;
+}
+
+.f48-attendance-table th {
+    background-color: #f8f8f8;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.f48-attendance-table input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.f48-remove-btn {
+    border: none;
+    background: transparent;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.f48-add-btn {
+    margin-top: 15px;
+    padding: 6px 15px;
+    cursor: pointer;
+}
+
+.f48-signature-section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.f48-sig-box { width: 45%; }
+
+.f48-footer-note {
+    margin-top: 30px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.f48-bottom-disclaimer {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 15px;
+    border-top: 1px solid #000;
+}
+
+@media print {
+    .no-print { display: none; }
+}

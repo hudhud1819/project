@@ -1,0 +1,153 @@
+.f41-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.f41-container-fixed {
+    width: 1200px;
+    background: white;
+   
+}
+
+.f41-body-content {
+    padding: 40px;
+}
+
+/* Header Dashed Line Styling */
+.f41-top-meta-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.f41-meta-field {
+    display: flex;
+    align-items: flex-end;
+}
+
+.f41-to-container { width: 60%; }
+.f41-date-container { width: 30%; }
+
+.f41-label {
+    font-size: 16px;
+    margin-right: 10px;
+    white-space: nowrap;
+}
+
+.f41-dash-wrapper {
+    position: relative;
+    flex-grow: 1;
+}
+
+.f41-header-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    padding: 0 5px;
+    position: relative;
+    z-index: 2;
+}
+
+.f41-line-overlay {
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    right: 0;
+    border-bottom: 1px dashed #000;
+    z-index: 1;
+}
+
+.f41-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.f41-table th, .f41-table td {
+    border: 1px solid #000;
+    padding: 0;
+}
+
+.f41-table th {
+    height: 45px;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.f41-table input {
+    width: 100%;
+    height: 35px;
+    border: none;
+    outline: none;
+    padding: 0 5px;
+}
+
+.f41-sn-cell { text-align: center; }
+
+.f41-remove-btn {
+    border: none;
+    background: transparent;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f41-add-btn {
+    margin-top: 15px;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+.f41-notification-para {
+    margin-top: 50px;
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+.f41-inline-dash {
+    border: none;
+    border-bottom: 1px dashed #000;
+    margin: 0 5px;
+    text-align: center;
+    outline: none;
+    background: transparent;
+}
+
+.f41-signature-footer {
+    margin-top: 80px;
+    float: right;
+    width: 350px;
+    text-align: center;
+}
+
+.f41-sig-line {
+    border-bottom: 1px dashed #000;
+    margin-bottom: 5px;
+}
+
+.f41-sig-title {
+    font-weight: bold;
+}
+
+.f41-bottom-disclaimer {
+    clear: both;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 20px;
+    border-top: 1px solid #000;
+}
+
+@media print {
+    .no-print { display: none; }
+}

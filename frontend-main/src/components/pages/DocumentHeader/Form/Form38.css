@@ -1,0 +1,107 @@
+.f38-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.f38-container-fixed {
+    width: 1200px; /* Locked to standard header width */
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.f38-body-content {
+    padding: 30px;
+}
+
+.f38-meta-section {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.f38-label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.f38-underline-input {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px dashed #000;
+    outline: none;
+    padding: 2px 5px;
+}
+
+.f38-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ensures column widths are respected */
+}
+
+.f38-table th, .f38-table td {
+    border: 1px solid #000;
+    padding: 0;
+}
+
+.f38-table th {
+    font-size: 12px;
+    padding: 8px 4px;
+    background: #fff;
+    vertical-align: middle;
+}
+
+.f38-sn-cell {
+    text-align: center;
+    font-weight: bold;
+}
+
+.f38-table textarea {
+    width: 100%;
+    min-height: 60px;
+    border: none;
+    resize: none;
+    outline: none;
+    padding: 5px;
+    font-family: inherit;
+    font-size: 13px;
+    display: block;
+}
+
+.f38-action-cell {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.f38-remove-btn {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 22px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.f38-add-btn {
+    margin-top: 20px;
+    padding: 8px 16px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.f38-footer-msg {
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 15px;
+    border-top: 1px solid #000;
+}
+
+@media print {
+    .no-print { display: none; }
+    .f38-wrapper { padding: 0; }
+    .f38-container-fixed { border: none; }
+}

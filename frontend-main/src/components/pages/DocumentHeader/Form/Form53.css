@@ -1,0 +1,74 @@
+.f53-master-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f0f2f5;
+}
+
+.f53-paper {
+    width: 850px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.f53-content-area {
+    padding: 40px 60px;
+}
+
+.f53-section {
+    margin-bottom: 25px;
+}
+
+.f53-section-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.f53-row {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 12px;
+}
+
+.f53-row label {
+    font-size: 14px;
+    margin-right: 10px;
+    white-space: nowrap;
+    min-width: 160px;
+}
+
+.f53-dash-input {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px dashed #000; /* Added dashed line */
+    outline: none;
+    font-size: 14px;
+    padding: 2px 5px;
+    background: transparent;
+}
+
+.f53-dash-area {
+    flex-grow: 1;
+    border: none;
+    border-bottom: 1px dashed #000; /* Added dashed line */
+    outline: none;
+    resize: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.f53-dual-row {
+    gap: 30px;
+}
+
+.f53-flex-item {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+}
+
+.f53-flex-item label {
+    min-width: fit-content;
+}

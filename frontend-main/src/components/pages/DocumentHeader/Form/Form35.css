@@ -1,0 +1,94 @@
+.f35-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.f35-container-fixed {
+    width: 1200px; /* Locked to match your Header requirement */
+    background: white;
+  
+}
+
+.f35-body-content {
+    padding: 30px;
+}
+
+.f35-meta-section { margin-bottom: 25px; }
+
+.f35-input-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.f35-label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.f35-fill-line {
+    flex-grow: 1;
+    max-width: 500px;
+    border: none;
+    border-bottom: 1px solid #000;
+    outline: none;
+    padding: 2px 8px;
+}
+
+.f35-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.f35-table th, .f35-table td {
+    border: 1px solid #000;
+}
+
+.f35-table th {
+    padding: 10px;
+    background: #f9f9f9;
+}
+
+.f35-sn-col { text-align: center; vertical-align: middle; font-weight: bold; }
+
+.f35-table textarea {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    resize: none;
+    outline: none;
+    padding: 8px;
+    display: block;
+}
+
+/* Row Action Buttons */
+.f35-action-col {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.f35-remove-btn {
+    background: none;
+    border: none;
+    color: #ff0000;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.f35-add-row-btn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.f35-add-row-btn:hover { background-color: #34495e; }
+
+.f35-footer-area { padding: 20px 30px; }
